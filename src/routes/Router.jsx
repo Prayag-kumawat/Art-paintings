@@ -3,9 +3,10 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 import Layout from "../layout/Layout";
 
-import Home from "../pages/Home";
+import Home from "../pages/home/Home";
 import Contact from "../pages/home/Contact";
 import About from "../pages/home/About";
+import Gallery from "../pages/home/Gallery";
 import Error from "../pages/error/Error";
 
 /* Auth Pages */
@@ -14,14 +15,15 @@ import Signin from "../pages/auth/Signin";
 import VerifyEmail from "../pages/auth/VerifyEmail";
 import ForgetPassword from "../pages/auth/ForgetPassword";
 import ResetPassword from "../pages/auth/ResetPassword";
-import Gallery from "../pages/Gallery";
 
 import ProtectedRoute from "../components/ProtectedRoute";
 import AdminLayout from "../layout/AdminLayout";
 import AdminDashboard from "../pages/admin/AdminDashboard";
 import AdminPaintings from "../pages/admin/AdminPaintings";
 import AdminOrders from "../pages/admin/AdminOrders";
+
 import Profile from "../pages/Profile";
+import Cart from "../pages/home/Cart";
 
 const Router = () => {
   const routes = createBrowserRouter([
@@ -40,6 +42,7 @@ const Router = () => {
           ),
         },
         { path: "contact", element: <Contact /> },
+        { path: "carts", element: <Cart /> },
         { path: "about", element: <About /> },
         { path: "profile", element: <Profile /> },
       ],

@@ -1,42 +1,405 @@
 [
   {
-    "id": 1,
+    "id": "p001",
+    "slug": "whispers-of-emotion",
     "title": "Whispers of Emotion",
     "price": 6200,
+    "discountPrice": null,
+    "currency": "INR",
+
     "category": "Portrait",
-    "size": "18 x 24 inches",
+    "style": ["Modern", "Expressive"],
+    "tags": ["portrait", "emotion", "handmade"],
+
+    "size": {
+      "width": 18,
+      "height": 24,
+      "unit": "inches"
+    },
+
+    "orientation": "Vertical",
     "medium": "Oil on Canvas",
-    "image": "/images/p1.jpg",
-    "description": "A deep emotional portrait capturing inner silence and strength."
+    "surface": "Canvas",
+    "texture": false,
+
+    "artist": {
+      "name": "Eleanor Perkins",
+      "bio": "Contemporary artist inspired by human emotions.",
+      "profileImage": "/images/artist.jpg"
+    },
+
+    "description": "A deep emotional portrait capturing inner silence and strength.",
+    "story": "This artwork explores unspoken emotions through subtle expressions and warm tones.",
+
+    "images": {
+      "cover": "/images/p1.jpg",
+      "gallery": ["/images/p1.jpg", "/images/p1-2.jpg", "/images/p1-3.jpg"]
+    },
+
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "7-10 days",
+      "framed": false
+    },
+
+    "seo": {
+      "metaTitle": "Whispers of Emotion | Original Portrait Painting",
+      "metaDescription": "Buy original handmade portrait painting – Whispers of Emotion."
+    },
+
+    "createdAt": "2025-01-10"
   },
+
   {
-    "id": 2,
+    "id": "p002",
+    "slug": "autumn-path",
     "title": "Autumn Path",
     "price": 5400,
+    "discountPrice": 4900,
+    "currency": "INR",
+
     "category": "Landscape",
-    "size": "20 x 30 inches",
+    "style": ["Nature", "Modern"],
+    "tags": ["landscape", "nature", "autumn"],
+
+    "size": {
+      "width": 20,
+      "height": 30,
+      "unit": "inches"
+    },
+
+    "orientation": "Horizontal",
     "medium": "Acrylic on Canvas",
-    "image": "/images/p2.jpg",
-    "description": "Inspired by nature, this artwork reflects calm and transformation."
+    "surface": "Canvas",
+    "texture": true,
+
+    "artist": {
+      "name": "Eleanor Perkins",
+      "profileImage": "/images/artist.jpg"
+    },
+
+    "description": "Inspired by nature, this artwork reflects calm and transformation.",
+    "story": "Painted during autumn walks, this piece captures golden light and quiet paths.",
+
+    "images": {
+      "cover": "/images/p2.jpg",
+      "gallery": ["/images/p2.jpg", "/images/p2-2.jpg"]
+    },
+
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "5-7 days",
+      "framed": true
+    },
+
+    "seo": {
+      "metaTitle": "Autumn Path | Landscape Painting",
+      "metaDescription": "Original landscape painting inspired by autumn nature."
+    },
+
+    "createdAt": "2025-01-12"
   },
+
   {
-    "id": 3,
+    "id": "p003",
+    "slug": "abstract-harmony",
     "title": "Abstract Harmony",
     "price": 7100,
+    "discountPrice": null,
+    "currency": "INR",
+
     "category": "Abstract",
-    "size": "24 x 24 inches",
+    "style": ["Abstract", "Texture Art"],
+    "tags": ["abstract", "texture", "modern"],
+
+    "size": {
+      "width": 24,
+      "height": 24,
+      "unit": "inches"
+    },
+
+    "orientation": "Square",
     "medium": "Mixed Media",
-    "image": "/images/p3.jpg",
-    "description": "Bold strokes and colors expressing creative freedom."
+    "surface": "Canvas Board",
+    "texture": true,
+
+    "artist": {
+      "name": "Eleanor Perkins"
+    },
+
+    "description": "Bold strokes and colors expressing creative freedom.",
+    "story": "An exploration of balance using textures, palette knives, and layered colors.",
+
+    "images": {
+      "cover": "/images/p3.jpg",
+      "gallery": ["/images/p3.jpg", "/images/p3-2.jpg", "/images/p3-3.jpg"]
+    },
+
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+
+    "shipping": {
+      "readyToShip": false,
+      "deliveryTime": "10-14 days",
+      "framed": false
+    },
+
+    "seo": {
+      "metaTitle": "Abstract Harmony | Texture Art Painting",
+      "metaDescription": "Buy abstract texture art painting – Abstract Harmony."
+    },
+
+    "createdAt": "2025-01-15"
   },
+
   {
-    "id": 4,
+    "id": "p004",
+    "slug": "golden-forest",
     "title": "Golden Forest",
     "price": 5800,
+    "discountPrice": null,
+    "currency": "INR",
+
     "category": "Landscape",
-    "size": "18 x 24 inches",
+    "style": ["Nature", "Impressionism"],
+    "tags": ["forest", "landscape", "nature"],
+
+    "size": {
+      "width": 18,
+      "height": 24,
+      "unit": "inches"
+    },
+
+    "orientation": "Vertical",
     "medium": "Acrylic on Canvas",
-    "image": "/images/p4.jpg",
-    "description": "A peaceful forest scene painted during autumn season."
+    "surface": "Canvas",
+    "texture": false,
+
+    "artist": {
+      "name": "Eleanor Perkins"
+    },
+
+    "description": "A peaceful forest scene painted during autumn season.",
+    "story": "Soft light filtering through trees creates a warm and calming mood.",
+
+    "images": {
+      "cover": "/images/p4.jpg",
+      "gallery": ["/images/p4.jpg", "/images/p4-2.jpg"]
+    },
+
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "6-9 days",
+      "framed": true
+    },
+
+    "seo": {
+      "metaTitle": "Golden Forest | Nature Landscape Painting",
+      "metaDescription": "Original forest landscape painting inspired by autumn."
+    },
+
+    "createdAt": "2025-01-18"
+  },
+  {
+    "id": "p005",
+    "slug": "crimson-texture",
+    "title": "Crimson Texture",
+    "price": 6900,
+    "discountPrice": null,
+    "currency": "INR",
+    "category": "Texture Art",
+    "style": ["Texture Art", "Modern"],
+    "tags": ["texture", "red", "modern"],
+    "size": { "width": 24, "height": 30, "unit": "inches" },
+    "orientation": "Vertical",
+    "medium": "Acrylic & Texture Medium",
+    "surface": "Canvas",
+    "texture": true,
+    "artist": { "name": "Eleanor Perkins" },
+    "description": "Bold crimson texture art with expressive knife strokes.",
+    "story": "This artwork represents intensity and passion through layered textures.",
+    "images": {
+      "cover": "/images/p5.jpg",
+      "gallery": ["/images/p5.jpg", "/images/p5-2.jpg"]
+    },
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "7-10 days",
+      "framed": false
+    },
+    "seo": {
+      "metaTitle": "Crimson Texture | Texture Art Painting",
+      "metaDescription": "Original red texture art painting on canvas."
+    },
+    "createdAt": "2025-01-20"
+  },
+  {
+    "id": "p006",
+    "slug": "silent-blues",
+    "title": "Silent Blues",
+    "price": 5200,
+    "discountPrice": null,
+    "currency": "INR",
+    "category": "Abstract",
+    "style": ["Abstract", "Minimal"],
+    "tags": ["abstract", "blue", "calm"],
+    "size": { "width": 20, "height": 20, "unit": "inches" },
+    "orientation": "Square",
+    "medium": "Acrylic on Canvas",
+    "surface": "Canvas",
+    "texture": false,
+    "artist": { "name": "Eleanor Perkins" },
+    "description": "Minimal abstract art in calming blue tones.",
+    "story": "Inspired by silence, water, and emotional balance.",
+    "images": {
+      "cover": "/images/p6.png",
+      "gallery": ["/images/p6.jpg"]
+    },
+    "isFeatured": false,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "5-7 days",
+      "framed": true
+    },
+    "seo": {
+      "metaTitle": "Silent Blues | Abstract Painting",
+      "metaDescription": "Calming abstract painting in blue shades."
+    },
+    "createdAt": "2025-01-22"
+  },
+  {
+    "id": "p007",
+    "slug": "golden-horizon",
+    "title": "Golden Horizon",
+    "price": 6400,
+    "discountPrice": 5900,
+    "currency": "INR",
+    "category": "Landscape",
+    "style": ["Nature", "Modern"],
+    "tags": ["sunset", "landscape", "golden"],
+    "size": { "width": 30, "height": 18, "unit": "inches" },
+    "orientation": "Horizontal",
+    "medium": "Acrylic on Canvas",
+    "surface": "Canvas",
+    "texture": false,
+    "artist": { "name": "Eleanor Perkins" },
+    "description": "Golden sunset landscape with soft gradients.",
+    "story": "Painted to capture the warmth of evening skies.",
+    "images": {
+      "cover": "/images/p7.jpg",
+      "gallery": ["/images/p7.jpg", "/images/p7-2.jpg"]
+    },
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "6-8 days",
+      "framed": true
+    },
+    "seo": {
+      "metaTitle": "Golden Horizon | Sunset Landscape Painting",
+      "metaDescription": "Original sunset landscape painting on canvas."
+    },
+    "createdAt": "2025-01-24"
+  },
+  {
+    "id": "p008",
+    "slug": "monochrome-soul",
+    "title": "Monochrome Soul",
+    "price": 4800,
+    "discountPrice": null,
+    "currency": "INR",
+    "category": "Portrait",
+    "style": ["Portrait", "Minimal"],
+    "tags": ["portrait", "black-white", "emotion"],
+    "size": { "width": 18, "height": 24, "unit": "inches" },
+    "orientation": "Vertical",
+    "medium": "Charcoal & Acrylic",
+    "surface": "Canvas",
+    "texture": false,
+    "artist": { "name": "Eleanor Perkins" },
+    "description": "Black and white portrait with deep emotional expression.",
+    "story": "A study of emotions using minimal color and contrast.",
+    "images": {
+      "cover": "/images/p8.jpg",
+      "gallery": ["/images/p8.jpg"]
+    },
+    "isFeatured": false,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+    "shipping": {
+      "readyToShip": false,
+      "deliveryTime": "10-12 days",
+      "framed": false
+    },
+    "seo": {
+      "metaTitle": "Monochrome Soul | Portrait Painting",
+      "metaDescription": "Expressive monochrome portrait artwork."
+    },
+    "createdAt": "2025-01-26"
+  },
+  {
+    "id": "p009",
+    "slug": "earth-rhythm",
+    "title": "Earth Rhythm",
+    "price": 7200,
+    "discountPrice": null,
+    "currency": "INR",
+    "category": "Texture Art",
+    "style": ["Texture Art", "Abstract"],
+    "tags": ["texture", "earth", "abstract"],
+    "size": { "width": 24, "height": 24, "unit": "inches" },
+    "orientation": "Square",
+    "medium": "Mixed Media & Texture Paste",
+    "surface": "Canvas",
+    "texture": true,
+    "artist": { "name": "Eleanor Perkins" },
+    "description": "Earth-toned texture art inspired by natural rhythms.",
+    "story": "Layers and textures reflect movement found in nature.",
+    "images": {
+      "cover": "/images/p9.jpg",
+      "gallery": ["/images/p9.jpg", "/images/p9-2.jpg"]
+    },
+    "isFeatured": true,
+    "isAvailable": true,
+    "isSold": false,
+    "stock": 1,
+    "shipping": {
+      "readyToShip": true,
+      "deliveryTime": "8-10 days",
+      "framed": false
+    },
+    "seo": {
+      "metaTitle": "Earth Rhythm | Texture Art Painting",
+      "metaDescription": "Original earth-toned texture painting."
+    },
+    "createdAt": "2025-01-28"
   }
 ]

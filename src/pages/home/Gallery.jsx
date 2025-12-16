@@ -1,4 +1,4 @@
-import paintings from "../data/data.json";
+import paintings from "../../data/data.json";
 
 const Gallery = () => {
   return (
@@ -9,7 +9,7 @@ const Gallery = () => {
         {paintings.map((art) => (
           <div key={art.id} className="bg-white rounded shadow">
             <img
-              src={art.image}
+              src={art.images.cover}
               alt={art.title}
               className="h-56 w-full object-cover rounded-t"
             />
