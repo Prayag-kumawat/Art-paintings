@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Whispers of Emotion",
+    "price": 6200,
+    "category": "Portrait",
+    "size": "18 x 24 inches",
+    "medium": "Oil on Canvas",
+    "image": "/images/p1.jpg",
+    "description": "A deep emotional portrait capturing inner silence and strength."
+  },
+  {
+    "id": 2,
+    "title": "Autumn Path",
+    "price": 5400,
+    "category": "Landscape",
+    "size": "20 x 30 inches",
+    "medium": "Acrylic on Canvas",
+    "image": "/images/p2.jpg",
+    "description": "Inspired by nature, this artwork reflects calm and transformation."
+  },
+  {
+    "id": 3,
+    "title": "Abstract Harmony",
+    "price": 7100,
+    "category": "Abstract",
+    "size": "24 x 24 inches",
+    "medium": "Mixed Media",
+    "image": "/images/p3.jpg",
+    "description": "Bold strokes and colors expressing creative freedom."
+  },
+  {
+    "id": 4,
+    "title": "Golden Forest",
+    "price": 5800,
+    "category": "Landscape",
+    "size": "18 x 24 inches",
+    "medium": "Acrylic on Canvas",
+    "image": "/images/p4.jpg",
+    "description": "A peaceful forest scene painted during autumn season."
+  }
+]
