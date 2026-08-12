@@ -24,6 +24,9 @@ import AdminOrders from "../pages/admin/AdminOrders";
 
 import Profile from "../pages/Profile";
 import Cart from "../pages/home/Cart";
+import AddPainting from "../pages/admin/AddPainting";
+import AdminEditPainting from "../pages/admin/AdminEditPainting";
+import PaintingDetails from "../pages/home/PaintingDetails";
 
 const Router = () => {
   const routes = createBrowserRouter([
@@ -41,8 +44,12 @@ const Router = () => {
             </ProtectedRoute>
           ),
         },
+        {
+          path: "paintings/:slug",
+          element: <PaintingDetails />,
+        },
         { path: "contact", element: <Contact /> },
-        { path: "carts", element: <Cart /> },
+        { path: "cart", element: <Cart /> },
         { path: "about", element: <About /> },
         { path: "profile", element: <Profile /> },
       ],
@@ -56,9 +63,12 @@ const Router = () => {
         </ProtectedRoute>
       ),
       children: [
+        { index: true, element: <AdminDashboard /> },
         { path: "dashboard", element: <AdminDashboard /> },
         { path: "paintings", element: <AdminPaintings /> },
+        { path: "paintings/add", element: <AddPainting /> },
         { path: "orders", element: <AdminOrders /> },
+        { path: "paintings/edit/:id", element: <AdminEditPainting /> },
       ],
     },
 
